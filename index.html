@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mindscripts - Your Next Favorite Book</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header id="navbar">
+      <div class="container nav-container">
+        <div class="brand">
+          <svg
+            class="logo"
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25"
+            />
+          </svg>
+          <span class="brand-name">Mindscripts</span>
+        </div>
+
+        <nav>
+          <ul class="nav-links" id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#suggestions">Suggestions</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li>
+              <button id="theme-toggle" class="theme-btn">
+                <i class="fas fa-moon"></i>
+              </button>
+            </li>
+          </ul>
+        </nav>
+        <div class="menu-toggle" id="menu-toggle">
+          <i class="fas fa-bars"></i>
+        </div>
+      </div>
+    </header>
+
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h1 class="animate-on-load">Discover Your Next Great Read</h1>
+        <p class="animate-on-load delay-1">
+          Uncover hidden gems and popular bestsellers. Dive into a world of
+          curated book suggestions tailored for every reader.
+        </p>
+        <a href="#suggestions" class="btn animate-on-load delay-2"
+          >Explore Suggestions</a
+        >
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="card fade-in">
+        <h2>About Mindscripts</h2>
+        <p>
+          Mindscripts was born from a passion for reading. We believe there's a
+          perfect book out there for everyone, and our mission is to help you
+          find it. Our team of avid readers curates lists across all genres—from
+          life-changing non-fiction to epic fantasy worlds—to spark your next
+          reading journey.
+        </p>
+      </div>
+    </section>
+
+    <section id="suggestions" class="section">
+      <h2 class="fade-in">Featured Suggestions</h2>
+      <div class="suggestions-grid">
+        <div class="book-card fade-in">
+          <img src="images/atomichabits.jpg.jpg" alt="Atomic Habits Cover" />
+          <div class="book-info">
+            <h3>Atomic Habits</h3>
+            <h4>by James Clear</h4>
+            <span class="genre genre-selfhelp">Self-Help</span>
+            <p>
+              An easy and proven way to build good habits and break bad ones.
+              Clear reveals practical strategies that teach you how to master
+              tiny behaviors.
+            </p>
+          </div>
+        </div>
+        <div class="book-card fade-in delay-1">
+          <img src="images/ikigai.jpg.jpg" alt="Ikigai Cover" />
+          <div class="book-info">
+            <h3>Ikigai</h3>
+            <h4>by Héctor García & Francesc Miralles</h4>
+            <span class="genre genre-wellness">Wellness</span>
+            <p>
+              Discover the Japanese secret to a long and happy life by finding
+              your purpose, or "Ikigai." Combines research with interviews of
+              Japan's longest-living people.
+            </p>
+          </div>
+        </div>
+        <div class="book-card fade-in delay-2">
+          <img src="images/manifest.jpg.jpg" alt="Manifest Cover" />
+          <div class="book-info">
+            <h3>Manifest</h3>
+            <h4>by Roxie Nafousi</h4>
+            <span class="genre genre-selfhelp">Self-Help</span>
+            <p>
+              A guide for anyone wanting to feel more empowered in their lives
+              by understanding the true art of manifestation and creating the
+              life you've always dreamed of.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="newsletter" class="section fade-in">
+      <div class="newsletter-card">
+        <h2>Join Our Reading List</h2>
+        <p>
+          Get weekly book recommendations and reading tips straight to your
+          inbox.
+        </p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Enter your email" required />
+          <button type="submit" class="btn">Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="card fade-in">
+        <h2>Get In Touch</h2>
+        <p>
+          Have a book suggestion or want to collaborate? We'd love to hear from
+          you!
+        </p>
+        <p>Email: info@mindscripts.com</p>
+      </div>
+    </section>
+
+    <button id="back-to-top"><i class="fas fa-arrow-up"></i></button>
+
+    <footer>
+      <p>© 2025 Mindscripts. All rights reserved.</p>
+      <div class="socials">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
